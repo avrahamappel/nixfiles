@@ -1,14 +1,7 @@
 { pkgs, ... }:
 
-let
-  inherit (import ../../../npins)
-    cosmic-manager
-    ;
-in
-
 {
   imports = [
-    "${cosmic-manager}/modules"
     ./compositor.nix
     ./dock.nix
     ./panel.nix

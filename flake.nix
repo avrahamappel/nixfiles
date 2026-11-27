@@ -12,6 +12,11 @@
       flake = false;
       url = "git+https://gitlab.com/rycee/nur-expressions.git";
     };
+    cosmic-manager = {
+      url = "github:HeitorAugustoLN/cosmic-manager";
+      inputs.home-manager.follows = "home-manager";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     qrscan = {
       url = "github:avrahamappel/qrscan";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
@@ -24,6 +29,7 @@
     , home-manager
     , nixpkgs-unstable
     , rycee-nur
+    , cosmic-manager
     , ...
     }@inputs:
 
@@ -49,7 +55,10 @@
 
           home-manager.users.avraham = {
             _module.args = extraArgs pkgs;
-            imports = [ ./home-manager ];
+            imports = [
+              "${cosmic-manager}/modules"
+              ./home-manager
+            ];
           };
 
           # Pin nixpkgs
