@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, pkgs-unstable, ... }:
 
 {
   imports = [
@@ -55,7 +55,8 @@
       # Media
       ffmpeg
       imagemagick
-      # yt-dlp
+      # Use unstable yt-dlp to get around broken rusty_v8 -> deno on stable
+      pkgs-unstable.yt-dlp
     ];
   };
 
