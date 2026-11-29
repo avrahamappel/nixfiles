@@ -22,29 +22,35 @@
     };
     "feeder" = buildMozillaXpiAddon {
       pname = "feeder";
-      version = "7.7.3";
+      version = "8.2.7";
       addonId = "{73239762-0d26-4b2e-82a5-49bfd13457f0}";
-      url = "https://addons.mozilla.org/firefox/downloads/file/3577754/feeder-7.7.3.xpi";
-      sha256 = "076b0e9df62d463d7a43c532b3d4bbb95ac4a2becaa987b26858462241f76ce7";
+      url = "https://addons.mozilla.org/firefox/downloads/file/5318335/feeder-8.2.7.xpi";
+      sha256 = "d6b56a31f810222532c5f3419c67c7e5b868a71d8197a9bf253be11a4a27fc8c";
       meta = with lib;
       {
         homepage = "https://feeder.co/";
         description = "Get a simple overview of your RSS and Atom feeds in the toolbar.";
         mozPermissions = [
           "tabs"
+          "storage"
+          "scripting"
+          "notifications"
+          "declarativeNetRequestWithHostAccess"
+          "cookies"
+          "unlimitedStorage"
+          "contextMenus"
+          "alarms"
           "http://*/*"
           "https://*/*"
-          "chrome://favicon/"
-          "storage"
-          "notifications"
-          "webNavigation"
-          "webRequest"
-          "webRequestBlocking"
-          "unlimitedStorage"
-          "http://feeder.co/*"
-          "http://*.feeder.co/*"
           "https://feeder.co/*"
           "https://*.feeder.co/*"
+          "https://feederstaging.com/*"
+          "https://*.feederstaging.com/*"
+          "http://dev.feeder.co/*"
+          "http://feederdev.com/*"
+          "http://*.feederdev.com/*"
+          "https://feederdev.com/*"
+          "https://*.feederdev.com/*"
         ];
         platforms = platforms.all;
       };
