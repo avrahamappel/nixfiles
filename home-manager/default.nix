@@ -1,4 +1,4 @@
-{ pkgs, lib, ... }:
+{ pkgs, ... }:
 
 {
   imports = [
@@ -55,7 +55,7 @@
       # Media
       ffmpeg
       imagemagick
-      yt-dlp
+      # yt-dlp
     ];
   };
 
