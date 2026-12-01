@@ -17,6 +17,4 @@
 
   # Enable configuring cosmic with `cosmic-manager`
   wayland.desktopManager.cosmic.enable = true;
-  # Remove unmanaged settings
-  wayland.desktopManager.cosmic.resetFiles = true;
 }
