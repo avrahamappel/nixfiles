@@ -11,7 +11,7 @@
       "tags*"
       ".direnv"
       ".envrc"
-      ".vimrc.lua"
+      ".vimrc.local"
     ];
 
     includes = [

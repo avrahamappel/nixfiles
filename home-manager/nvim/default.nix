@@ -213,17 +213,6 @@ in
       vim-vsnip
       plenary-nvim
 
-      # Load per-project config
-      {
-        plugin = nvim-config-local;
-        type = "lua";
-        config = /* lua */ ''
-          require('config-local').setup {
-            config_files = { ".vimrc.lua" }
-          }
-        '';
-      }
-
       # Load dotenv variables
       vim-dotenv
 
