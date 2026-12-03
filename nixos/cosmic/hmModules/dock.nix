@@ -8,7 +8,6 @@ in
   wayland.desktopManager.cosmic.configFile."com.system76.CosmicPanel.Dock" = {
     version = 1;
     entries = {
-      anchor_gap = true;
       autohide = mkRON "enum" "OnOverlap";
       autohide_behavior = {
         wait_time = 0;
@@ -16,11 +15,6 @@ in
         handle_size = 4;
         unhide_delay = 0;
       };
-      border_radius = 160;
-      exclusive_zone = false;
-      expand_to_edges = false;
-      margin = 4;
-      opacity = 1.0;
       plugins_center = mkRON "optional" [
         "com.system76.CosmicAppList"
         "com.system76.CosmicAppletMinimize"
