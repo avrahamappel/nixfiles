@@ -124,6 +124,8 @@ let
           "storage"
           "tabs"
           "unlimitedStorage"
+          "webRequest"
+          "webRequestBlocking"
         ];
       };
     };
