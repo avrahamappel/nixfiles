@@ -9,6 +9,7 @@ in
   wayland.desktopManager.cosmic.panels = [
     {
       name = "Panel";
+      margin = 0;
       plugins_center = mkRON "optional" [
         "com.system76.CosmicAppletTime"
         "io.github.cosmic_utils.weather-applet"
