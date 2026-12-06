@@ -1,4 +1,4 @@
-{ pkgs, pkgs-unstable, rycee-nur, config, ... }:
+{ pkgs, rycee-nur, config, ... }:
 
 let
   local-addons = pkgs.callPackage ./generated-firefox-addons.nix {
@@ -157,7 +157,7 @@ in
 {
   config.programs.firefox = {
     enable = true;
-    package = pkgs-unstable.firefox-devedition;
+    package = pkgs.firefox-devedition;
     profiles.dev-edition-default = profile;
 
     # Use new config path

@@ -1,4 +1,4 @@
-{ pkgs, pkgs-unstable, cosmicLib, ... }:
+{ pkgs, cosmicLib, ... }:
 
 let inherit (cosmicLib.cosmic) mkRON;
 in
@@ -35,7 +35,7 @@ in
 
   # Applet settings
   home.packages = [
-    pkgs-unstable.cosmic-ext-applet-sysinfo # Simple system info widget
+    pkgs.cosmic-ext-applet-sysinfo # Simple system info widget
     pkgs.cosmic-ext-applet-weather # Simple weather widget
   ];
 

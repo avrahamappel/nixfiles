@@ -1,4 +1,4 @@
-{ pkgs, pkgs-unstable, lib, ... }:
+{ pkgs, lib, ... }:
 
 let scripts = lib.optional pkgs.stdenv.isLinux pkgs.mpvScripts.mpris;
 in
@@ -6,12 +6,7 @@ in
 {
   programs.mpv.enable = true;
   # Enable media controls on Linux
-  # programs.mpv.scripts = scripts;
-
-  # Use unstable mpv to get around broken rusty_v8 -> deno -> yt-dlp on stable
-  programs.mpv.package = pkgs-unstable.mpv.override {
-    inherit scripts;
-  };
+  programs.mpv.scripts = scripts;
 
   # Apply graphics settings to mpv
   # See https://nixos.wiki/wiki/Accelerated_Video_Playback#MPV

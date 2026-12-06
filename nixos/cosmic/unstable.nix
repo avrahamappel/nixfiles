@@ -14,10 +14,6 @@ in
   disabledModules = [ "${modulesPath}/services/desktop-managers/cosmic.nix" ];
   imports = [ "${nixpkgs-unstable}/nixos/modules/services/desktop-managers/cosmic.nix" ];
 
-  options = {
-    security.polkit.enablePkexecWrapper = lib.mkEnableOption "Dummy enablePkexecWrapper to satisfy unstable cosmic module";
-  };
-
   config = {
     # Overlay unstable cosmic packages
     nixpkgs.overlays = [

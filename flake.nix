@@ -2,9 +2,9 @@
   description = "Entrypoint for both NixOS and standalone home-manager";
 
   inputs = {
-    nixpkgs.url = "nixpkgs/nixos-26.05";
+    nixpkgs.url = "nixpkgs/nixos-26.11";
     home-manager = {
-      url = "home-manager/release-26.05";
+      url = "home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nixpkgs-unstable.url = "nixpkgs/nixos-unstable";

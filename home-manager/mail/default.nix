@@ -1,7 +1,7 @@
-{ pkgs-unstable, lib, config, ... }:
+{ pkgs, lib, config, ... }:
 
 let
-  package = pkgs-unstable.mailspring.overrideAttrs {
+  package = pkgs.mailspring.overrideAttrs {
     postPatch = ''
       echo 'Disabling update notification'
       sed -i 's/updater.getState()/false/' app/internal_packages/notifications/lib/items/update-notification.tsx
