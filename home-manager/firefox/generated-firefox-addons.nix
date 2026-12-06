@@ -22,14 +22,14 @@
     };
     "feeder" = buildMozillaXpiAddon {
       pname = "feeder";
-      version = "8.2.7";
+      version = "8.2.12";
       addonId = "{73239762-0d26-4b2e-82a5-49bfd13457f0}";
-      url = "https://addons.mozilla.org/firefox/downloads/file/5318335/feeder-8.2.7.xpi";
-      sha256 = "d6b56a31f810222532c5f3419c67c7e5b868a71d8197a9bf253be11a4a27fc8c";
+      url = "https://addons.mozilla.org/firefox/downloads/file/5354432/feeder-8.2.12.xpi";
+      sha256 = "19b04b1c257fbcb0add4beae1de964eaa63e3068491fb9df8a47ab40e2d2ffbe";
       meta = with lib;
       {
         homepage = "https://feeder.co/";
-        description = "Get a simple overview of your RSS and Atom feeds in the toolbar.";
+        description = "The RSS reader in your Firefox toolbar. A number on the Feeder button counts what's new, and your feeds open over the page you're on. Free, no account needed.";
         mozPermissions = [
           "tabs"
           "storage"
@@ -40,6 +40,8 @@
           "unlimitedStorage"
           "contextMenus"
           "alarms"
+          "webRequest"
+          "webRequestBlocking"
           "http://*/*"
           "https://*/*"
           "https://feeder.co/*"
