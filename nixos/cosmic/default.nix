@@ -52,11 +52,16 @@ in
     nixpkgs.overlays = [
       (final: prev: {
         gnome-settings-daemon = prev.gnome-settings-daemon.overrideAttrs
-          (prevAttrs: {
-            buildInputs = (lib.remove prev.libgnomekbd prevAttrs.buildInputs)
-              # Need to specify some deps manually now
-              ++ (with prev; [ cups fontconfig libx11 libxfixes ]);
-          });
+          (prevAttrs:
+            assert lib.assertMsg
+              (lib.elem prev.libgnomekbd prev.gnome-settings-daemon.buildInputs)
+              "Upstream has already removed libgnomekbd from gnome-settings-daemon";
+
+            {
+              buildInputs = (lib.remove prev.libgnomekbd prevAttrs.buildInputs)
+                # Need to specify some deps manually now
+                ++ (with prev; [ cups fontconfig libx11 libxfixes ]);
+            });
       })
     ];
 
