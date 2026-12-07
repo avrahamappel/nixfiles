@@ -31,17 +31,6 @@
       # Nix
       ns = "nix-shell -p $@ --run zsh";
       nr = "nix repl";
-      nd = "nix build nixpkgs#nixpkgs-manual --no-link --print-out-paths | xargs -I{} ${if pkgs.stdenv.isDarwin then "open" else "xdg-open"} {}/share/doc/nixpkgs/manual.html";
-
-      # NixOS
-      sne = "sudo nvim /etc/nixos/configuration.nix";
-      snf = "sudo nixos-rebuild switch --fast";
-      snu = "sudo nix flake update --flake /etc/nixos && nh os switch";
-
-      # Home Manager
-      hm = "home-manager";
-      hme = "home-manager edit";
-      hmu = "nh home switch -u";
 
       # Git
       ga = "git add -p";
