@@ -15,7 +15,7 @@
         size = 12.5;
       };
       cursor.vi_mode_style.blinking = "On";
-      keyboard.bindings = lib.optionals pkgs.stdenv.isLinux [
+      keyboard.bindings = lib.optionals pkgs.stdenv.hostPlatform.isLinux [
         {
           key = "N";
           mods = "Shift|Control";
@@ -25,7 +25,7 @@
           key = "F11";
           action = "ToggleFullscreen";
         }
-      ] ++ lib.optional pkgs.stdenv.isDarwin {
+      ] ++ lib.optional pkgs.stdenv.hostPlatform.isDarwin {
         key = "Space";
         mods = "Control|Alt";
         action = "ToggleViMode";

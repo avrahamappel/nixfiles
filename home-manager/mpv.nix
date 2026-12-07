@@ -1,6 +1,8 @@
 { pkgs, lib, ... }:
 
-let scripts = lib.optional pkgs.stdenv.isLinux pkgs.mpvScripts.mpris;
+let
+  scripts = lib.optional pkgs.stdenv.hostPlatform.isLinux
+    pkgs.mpvScripts.mpris;
 in
 
 {
@@ -10,7 +12,7 @@ in
 
   # Apply graphics settings to mpv
   # See https://nixos.wiki/wiki/Accelerated_Video_Playback#MPV
-  programs.mpv.config = lib.optionalAttrs pkgs.stdenv.isLinux {
+  programs.mpv.config = lib.optionalAttrs pkgs.stdenv.hostPlatform.isLinux {
     hwdec = "auto-safe";
     vo = "gpu";
     profile = "gpu-hq";

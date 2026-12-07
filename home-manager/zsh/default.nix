@@ -1,5 +1,8 @@
 { pkgs, ... }:
 
+let inherit (pkgs.stdenv.hostPlatform) isLinux;
+in
+
 {
   imports = [ ./prompt.nix ];
 
@@ -24,9 +27,9 @@
       # Shell
       e = "$EDITOR $*";
       j = "jobs";
-      o = if pkgs.stdenv.isLinux then "xdg-open" else "open";
-      c = if pkgs.stdenv.isLinux then "wl-copy" else "pbcopy";
-      p = if pkgs.stdenv.isLinux then "wl-paste" else "pbpaste";
+      o = if isLinux then "xdg-open" else "open";
+      c = if isLinux then "wl-copy" else "pbcopy";
+      p = if isLinux then "wl-paste" else "pbpaste";
 
       # Nix
       ns = "nix-shell -p $@ --run zsh";
