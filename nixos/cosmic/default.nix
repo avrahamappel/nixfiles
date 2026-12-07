@@ -10,15 +10,9 @@ in
     ./unstable.nix
   ];
 
-  options.cosmic = with lib.types; {
+  options.cosmic = {
     enable = lib.mkEnableOption "COSMIC desktop environment" // {
       default = true;
-    };
-
-    manualLocation = {
-      enable = lib.mkEnableOption "Enable setting manual location (e.g. for weather)";
-      latitude = lib.mkOption { type = oneOf [ float str ]; };
-      longitude = lib.mkOption { type = oneOf [ float str ]; };
     };
   };
 
