@@ -30,18 +30,6 @@ in
     # COSMIC is a little overeager to connect to bluetooth
     hardware.bluetooth.powerOnBoot = false;
 
-    # Set GStreamer variable so cosmic-player works
-    environment.sessionVariables.GST_PLUGIN_SYSTEM_PATH_1_0 =
-      lib.makeSearchPath "lib/gstreamer-1.0" (with pkgs.gst_all_1; [
-        gstreamer.out
-        gst-plugins-base
-        gst-plugins-good
-        gst-plugins-bad
-        gst-plugins-ugly
-        gst-libav
-        gst-vaapi
-      ]);
-
     services.desktopManager.cosmic.showExcludedPkgsWarning = false;
     environment.cosmic.excludePackages = with pkgs; [
       orca # BH I don't need a screen reader
