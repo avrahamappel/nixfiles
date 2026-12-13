@@ -85,6 +85,7 @@ let
           "sessions"
           "storage"
           "tabs"
+          "tabGroups"
           "topSites"
         ];
         ${qr-code-address-bar.addonId}.permissions = [ "activeTab" "menus" ];
