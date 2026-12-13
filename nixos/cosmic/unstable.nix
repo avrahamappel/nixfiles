@@ -41,6 +41,7 @@ in
             "cosmic-player"
             "cosmic-protocols"
             "cosmic-randr"
+            "cosmic-reader"
             "cosmic-screenshot"
             "cosmic-session"
             "cosmic-settings"
@@ -51,6 +52,7 @@ in
             "cosmic-viewer"
             "cosmic-wallpapers"
             "cosmic-workspaces-epoch"
+            "pop-launcher"
             "xdg-desktop-portal-cosmic"
           ];
         in
