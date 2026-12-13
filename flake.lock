@@ -101,11 +101,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796996633,
-        "narHash": "sha256-9l1o0IxOghFQRr21ghiZHDzi78IOHYA32Hlzo0mm9fw=",
+        "lastModified": 1797176638,
+        "narHash": "sha256-D2Yy9D6LGOoMk1AqEJPXW35GhFotX/1bSgKSnkJn0pE=",
         "owner": "avrahamappel",
         "repo": "qrscan",
-        "rev": "869e28dc23f8c6a7cff2ea2201a8928acd78a875",
+        "rev": "d690bbec09d52456ffbde965be69931f33d00d40",
         "type": "github"
       },
       "original": {
