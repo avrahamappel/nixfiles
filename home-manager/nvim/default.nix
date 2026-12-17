@@ -83,7 +83,6 @@ in
 
       # Code style / syntax plugins
       editorconfig-vim
-      (vim-polyglot.overrideAttrs { meta.license = lib.licenses.mit; }) # License incorrectly set to unfree in nixpkgs, see https://github.com/vim-polyglot/vim-polyglot#license
       vim-endwise
 
       # Plugins that add actions
