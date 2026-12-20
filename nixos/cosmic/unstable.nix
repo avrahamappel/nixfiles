@@ -49,6 +49,7 @@ in
             "cosmic-sound-theme"
             "cosmic-store"
             "cosmic-term"
+            "cosmic-theme-bundles"
             "cosmic-viewer"
             "cosmic-wallpapers"
             "cosmic-workspaces-epoch"
