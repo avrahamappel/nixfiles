@@ -2,10 +2,10 @@
   {
     "feeder" = buildMozillaXpiAddon {
       pname = "feeder";
-      version = "8.2.12";
+      version = "8.2.15";
       addonId = "{73239762-0d26-4b2e-82a5-49bfd13457f0}";
-      url = "https://addons.mozilla.org/firefox/downloads/file/5354432/feeder-8.2.12.xpi";
-      sha256 = "19b04b1c257fbcb0add4beae1de964eaa63e3068491fb9df8a47ab40e2d2ffbe";
+      url = "https://addons.mozilla.org/firefox/downloads/file/5467044/feeder-8.2.15.xpi";
+      sha256 = "8c42fe8d6977b5685933f8f8e90afd1f6b44b2b519296277c766e647941bba40";
       meta = with lib;
       {
         homepage = "https://feeder.co/";
