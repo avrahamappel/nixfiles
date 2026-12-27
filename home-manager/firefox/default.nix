@@ -6,31 +6,26 @@ let
   };
 
   profile = {
-    extensions = with rycee-nur.firefox-addons; with local-addons; {
+    extensions = {
       packages =
         # rycee
-        [
+        (with rycee-nur.firefox-addons; [
           adblocker-ultimate
           browserpass
           duckduckgo-privacy-essentials
           qr-code-address-bar
           surfingkeys
-        ]
+        ])
         # local
-        ++ [
-          cors-everywhere
-          # For downloading stuff from archive.org.
-          # Requires disabling CORS to use,
-          # hence the previous addon
-          internet_archive_downloader
+        ++ (with local-addons; [
           feeder
-        ];
+        ]);
 
       exhaustivePermissions = true;
       exactPermissions = true;
       force = true;
 
-      settings = {
+      settings = (with rycee-nur.firefox-addons; {
         ${adblocker-ultimate.addonId}.permissions = [
           "<all_urls>"
           "contextMenus"
@@ -89,21 +84,7 @@ let
           "topSites"
         ];
         ${qr-code-address-bar.addonId}.permissions = [ "activeTab" "menus" ];
-        ${cors-everywhere.addonId}.permissions = [
-          "<all_urls>"
-          "storage"
-          "webRequest"
-          "webRequestBlocking"
-        ];
-        ${internet_archive_downloader.addonId}.permissions = [
-          "declarativeNetRequest"
-          "downloads"
-          "notifications"
-          "scripting"
-          "storage"
-          "tabs"
-          "unlimitedStorage"
-        ];
+      }) // (with local-addons; {
         ${feeder.addonId}.permissions = [
           "alarms"
           "contextMenus"
@@ -128,7 +109,7 @@ let
           "webRequest"
           "webRequestBlocking"
         ];
-      };
+      });
     };
 
     search.default = "ddg";

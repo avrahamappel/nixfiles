@@ -1,25 +1,5 @@
 { buildMozillaXpiAddon, fetchurl, lib, stdenv }:
   {
-    "cors-everywhere" = buildMozillaXpiAddon {
-      pname = "cors-everywhere";
-      version = "18.11.13.2044resigned1";
-      addonId = "cors-everywhere@spenibus";
-      url = "https://addons.mozilla.org/firefox/downloads/file/4270788/cors_everywhere-18.11.13.2044resigned1.xpi";
-      sha256 = "57cfe1ab28a483751d33311d8093badcf261b81c94c5f2aecce3d8e599053c69";
-      meta = with lib;
-      {
-        homepage = "http://spenibus.net";
-        description = "A firefox addon allowing the user to enable CORS everywhere by altering http responses.\n\nReport issues to the repository, with enough information to reproduce the problem: \nhttps://github.com/spenibus/cors-everywhere-firefox-addon/issues";
-        license = licenses.mit;
-        mozPermissions = [
-          "webRequest"
-          "webRequestBlocking"
-          "storage"
-          "<all_urls>"
-        ];
-        platforms = platforms.all;
-      };
-    };
     "feeder" = buildMozillaXpiAddon {
       pname = "feeder";
       version = "8.2.12";
@@ -53,29 +33,6 @@
           "http://*.feederdev.com/*"
           "https://feederdev.com/*"
           "https://*.feederdev.com/*"
-        ];
-        platforms = platforms.all;
-      };
-    };
-    "internet_archive_downloader" = buildMozillaXpiAddon {
-      pname = "internet_archive_downloader";
-      version = "1.2.4";
-      addonId = "internet_archive_downloader@timelegend.net";
-      url = "https://addons.mozilla.org/firefox/downloads/file/5160950/internet_archive_downloader-1.2.4.xpi";
-      sha256 = "de3ed81f03bdc9179812c188d6bfcb8a0bc59e0ffbb33e3e2b9ab935525fda21";
-      meta = with lib;
-      {
-        homepage = "https://github.com/elementdavv/internet_archive_downloader";
-        description = "Download PDF books from Internet Archive";
-        license = licenses.gpl3;
-        mozPermissions = [
-          "declarativeNetRequest"
-          "downloads"
-          "notifications"
-          "scripting"
-          "storage"
-          "tabs"
-          "unlimitedStorage"
         ];
         platforms = platforms.all;
       };
