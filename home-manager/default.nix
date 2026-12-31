@@ -14,7 +14,7 @@
     ./qr.nix
     ./rust.nix
     ./ssh.nix
-    ./terminal.nix
+    ./terminal
     ./zsh
   ];
 
