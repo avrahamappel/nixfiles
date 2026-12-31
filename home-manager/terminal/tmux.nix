@@ -11,7 +11,7 @@
       set-option -g set-titles-string '#{session_name} (tmux)'
 
       # True color settings
-      set -g default-terminal "$TERM"
+      set -g default-terminal tmux-256color
       set -ag terminal-overrides ",$TERM:Tc"
 
       # Undercurl settings
